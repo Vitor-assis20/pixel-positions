@@ -1,8 +1,8 @@
-        <div class="p-4 bg-white/5 rounded-xl flex flex-col text-center border border-transparent hover:border-blue-600 group">
+        <div class="p-4 bg-white/5 rounded-xl flex flex-col text-center border border-transparent hover:blue-600 group transition-colors duration-300">
             <div class="self-start text-sm">Laracast</div>
             
             <div class="py-8 ">
-                <h3 class="group-hover:text-blue-600 text-xl">Video producer</h3>
+                <h3 class="group-hover:text-blue-600 transition-colors duration-300 text-xl">Video producer</h3>
                 <p class="text-sm mt-4">Full time - from R$ 50,000</p>
             </div>
 
