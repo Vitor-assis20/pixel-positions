@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Definir Hanken Grotesk como fonte principal */
+    --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+
+    /* Redefinir black para red */
+    --color-black: #060606;
+
+    /* Tamanhos de fonte customizados */
+    --font-size-2xs: 10px;
+    --font-size-3xs: 8px;
+}
+
+/* CSS customizado para text-2xs */
+.text-2xs {
+    font-size: 10px;
+}
