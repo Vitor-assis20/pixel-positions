@@ -19,7 +19,7 @@
             <div>
                 <a href="/">
                     
-                    <img src="{{Vite::asset('resources/images/logo.svg')}}" alt="logo">
+                    <img src="{{ Vite::asset('resources/images/logo.svg') }}" alt="logo">
                 </a>
             </div>
 

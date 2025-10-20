@@ -1,24 +1,25 @@
-<div class="p-4 bg-white/5 rounded-xl flex text-center gap-x-6 border border-transparent hover:blue-600 group transition-colors duration-300">
+@props(['job'])
+<x-panel class="flex gap-x-6">
     <div>
-        <x-employer-logo/>
+        <x-employer-logo :employer="$job->employer"/>
    </div>
 
     <div class="flex-1 flex flex-col">
         <div class="self-start text-left">
-            <a href="#"class="text-sm text-gray-400 group-hover transition-colors duration-300" >Laracast</a>
+            <a href="#"class="text-sm text-gray-400" >{{ $job->employer->name }}</a>
             
-            <h3 class="font-bold text-xl text-justify">Video producer</h3>
+            <h3 class="font-bold text-xl text-justify group-hover:text-blue-600 transition-colors duration-300">{{ $job->title }}</h3>
             
         </div>
-        <p class="text-sm text-gray-400 mt-auto text-left">Full time - from R$ 50,000</p>
+        <p class="text-sm text-gray-400 mt-auto text-left">{{ $job->schedule }} - {{ $job->salary }}</p>
 
 
     </div>
 
 
     <div>
-        <x-tag>Tag</x-tag>
-        <x-tag>Tag</x-tag>
-        <x-tag>Tag</x-tag>
+        @foreach ($job->tags as $tag)
+            <x-tag size='small' :tag="$tag"/>
+        @endforeach
     </div>    
-</div>
+</x-panel>
